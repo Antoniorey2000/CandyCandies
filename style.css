@@ -1,0 +1,332 @@
+:root {
+  --rojo1: #8C2A3C;
+  --rojo2: #BF3B53;
+  --rojo3: hsl(353, 57%, 45%);
+  --rojo4: #8D2732;
+  --blanco: #FFFFFF;
+  --negro: #282828;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--blanco);
+
+
+  color: var(--negro);
+  margin: 0;
+  padding-bottom: 80px; /* espacio para footer */
+}
+
+header {
+  text-align: center;
+  background-color: #5a111f;
+  color: var(--blanco);
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+h1 {
+font-size: 2.5rem;
+margin-bottom: 10px;
+background: linear-gradient(90deg, #ffffff);
+-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+text-shadow: 0 2px 10px rgba(255, 255, 255, 0.459);
+}
+
+
+        .buttons-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 20px;
+            align-items: center;
+        }
+        
+        .button-row {
+            display: flex;
+            align-items: center;
+            width: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .button-row:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .social-name {
+            flex: 1;
+            text-align: left;
+            font-size: 1.3rem;
+            font-weight: 600;
+            padding-left: 10px;
+        }
+        
+        .whatsapp-name {
+            color: #25D366;
+        }
+        
+        .facebook-name {
+            color: #7298e9;
+        }
+        
+        .social-btn {
+            position: relative;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            font-size: 2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        .social-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .social-btn:hover::before {
+            transform: translateY(0);
+        }
+        
+        .social-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+        
+        .btn-tooltip {
+            position: absolute;
+            top: -40px;
+            background: rgba(0, 0, 0, 0.85);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        
+        .social-btn:hover .btn-tooltip {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .btn-tooltip::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-top: 5px solid rgba(0, 0, 0, 0.85);
+        }
+        
+        /* Estilos específicos para WhatsApp */
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+        }
+        
+        .whatsapp-btn:hover {
+            background: linear-gradient(135deg, #1ebe57, #0e7a5a);
+        }
+        
+        /* Estilos específicos para Facebook */
+        .facebook-btn {
+            background: linear-gradient(135deg, #3b5998, #2d4373);
+        }
+        
+        .facebook-btn:hover {
+            background: linear-gradient(135deg, #344e86, #253961);
+        }
+        
+        .footer {
+            margin-top: 50px;
+            color: #a0a0c0;
+            font-size: 0.9rem;
+            text-align: center;
+            max-width: 400px;
+        }
+.numero {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+h2 {
+  background-color: var(--rojo3);
+  color: var(--blanco);
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  margin: 40px 20px 10px 20px;
+}
+
+section {
+  margin: 0 20px 20px 20px;
+  border: 1px solid var(--rojo4);
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #de6e6e73;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dotted var(--rojo2);
+}
+
+li span {
+  color: var(--rojo4);
+  font-weight: bold;
+}
+
+.sub {
+  font-size: 0.9rem;
+  color: var(--rojo1);
+  text-align: center;
+  margin-top: 10px;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--rojo2);
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  overflow-x: auto;
+  white-space: nowrap;
+  display: flex;
+  padding: 10px 0;
+}
+
+footer::-webkit-scrollbar {
+  height: 6px;
+}
+
+footer::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.1);
+}
+
+footer::-webkit-scrollbar-thumb {
+  background: var(--rojo4);
+  border-radius: 3px;
+}
+
+footer button {
+  background-color: var(--blanco);
+  border: none;
+  color: var(--rojo4);
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin: 0 5px;
+}
+
+footer button:hover {
+  background-color: var(--rojo4);
+  color: var(--blanco);
+}
+
+/* Media Queries para Responsividad */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  footer {
+    justify-content: flex-start;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  
+  footer button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+}
+
+/* Móvil */
+@media (max-width: 768px) {
+  footer {
+    padding: 8px 0;
+  }
+  
+  footer button {
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 15px;
+    margin: 0 3px;
+  }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+  footer button {
+    padding: 7px 10px;
+    font-size: 12px;
+    border-radius: 12px;
+  }
+}
+@media (max-width: 768px) {
+  li {
+    font-size: 0.9rem;
+  }
+
+  footer button {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+  .button-row {
+                width: 280px;
+                padding: 8px 15px;
+            }
+            
+            .social-name {
+                font-size: 1.1rem;
+            }
+            
+            .social-btn {
+                width: 60px;
+                height: 60px;
+                font-size: 1.7rem;
+            }
+}
