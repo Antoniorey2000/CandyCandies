@@ -10,8 +10,7 @@
 body {
   font-family: 'Poppins', sans-serif;
   background-color: var(--blanco);
-
-
+  text-align: center;
   color: var(--negro);
   margin: 0;
   padding-bottom: 80px; /* espacio para footer */
@@ -38,7 +37,17 @@ background-clip: text;
 color: transparent;
 text-shadow: 0 2px 10px rgba(255, 255, 255, 0.459);
 }
-
+  table, th, td {
+    border: 1px solid black; /* Añade bordes para visualización */
+    border-collapse: collapse; /* Junta los bordes */
+    padding: 8px; /* Espacio dentro de las celdas */
+    width: 100%; 
+    text-align: left;
+  }
+  th {
+    background-color: #f2f2f27a; /* Color de fondo para encabezados */
+    text-align: left; /* Alineación de texto en encabezados */
+  }
 
         .buttons-container {
             display: flex;
